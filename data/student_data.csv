@@ -1,0 +1,5 @@
+student_name,student_id,ai(python),networking,basic_electronics,gender,total_marks,average_marks,grade
+Alice,101,85,80,75,female,240,80.0,A
+Bob,102,90,85,80,male,255,85.0,A
+Charlie,103,78,75,70,male,223,74.33333333333333,B
+David,104,93,88,85,male,266,88.66666666666667,A
